@@ -1,0 +1,67 @@
+2026-02-10 03:45:23,694 - INFO - [SYSTEM] [Monitor] System monitoring started
+2026-02-10 03:45:23,740 - INFO - [SYSTEM] [Defender] File Integrity Monitor started
+2026-02-10 03:45:23,754 - INFO - [SYSTEM] [Defender] Network Intrusion Detection started
+2026-02-10 03:45:24,701 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 84.2%
+2026-02-10 03:45:25,704 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 84.2%
+2026-02-10 03:45:25,759 - INFO - [SYSTEM] [Attacker] Attack simulations started
+2026-02-10 03:45:26,707 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 83.8%
+2026-02-10 03:45:27,711 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 82.8%
+2026-02-10 03:45:28,715 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 82.5%
+2026-02-10 03:45:29,721 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 82.6%
+2026-02-10 03:45:30,724 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 82.6%
+2026-02-10 03:45:31,727 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 82.4%
+2026-02-10 03:45:32,729 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 82.1%
+2026-02-10 03:45:33,731 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 81.6%
+2026-02-10 03:45:34,735 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 81.6%
+2026-02-10 03:45:35,738 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 81.7%
+2026-02-10 03:45:36,743 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 81.3%
+2026-02-10 03:45:37,746 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.4%
+2026-02-10 03:45:37,758 - INFO - [ATTACK] [PortScanner] Scanning port 50057
+2026-02-10 03:45:39,754 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.3%
+2026-02-10 03:45:40,756 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.3%
+2026-02-10 03:45:41,759 - INFO - [ATTACK] [BruteForce] Starting dictionary attack simulation
+2026-02-10 03:45:41,761 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.4%
+2026-02-10 03:45:41,763 - WARNING - [DEFENSE] [NetGuard] Brute force attempt detected from 127.0.0.1
+2026-02-10 03:45:42,277 - WARNING - [DEFENSE] [NetGuard] Brute force attempt detected from 127.0.0.1
+2026-02-10 03:45:42,775 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.4%
+2026-02-10 03:45:42,780 - WARNING - [DEFENSE] [NetGuard] Brute force attempt detected from 127.0.0.1
+2026-02-10 03:45:43,327 - WARNING - [DEFENSE] [NetGuard] Brute force attempt detected from 127.0.0.1
+2026-02-10 03:45:43,828 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.6%
+2026-02-10 03:45:43,833 - WARNING - [DEFENSE] [NetGuard] Brute force attempt detected from 127.0.0.1
+2026-02-10 03:45:44,832 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:45,835 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:46,838 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.6%
+2026-02-10 03:45:47,854 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:48,865 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:45:49,868 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:50,762 - INFO - [ATTACK] [PortScanner] Scanning port 50062
+2026-02-10 03:45:50,871 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:51,874 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:52,878 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:53,881 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:54,884 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.6%
+2026-02-10 03:45:55,887 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.6%
+2026-02-10 03:45:56,890 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:45:57,894 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:45:58,897 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:45:59,336 - INFO - [ATTACK] [BruteForce] Starting dictionary attack simulation
+2026-02-10 03:45:59,903 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:46:00,905 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:46:01,909 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:46:02,911 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:46:03,857 - INFO - [ATTACK] [PortScanner] Scanning port 50045
+2026-02-10 03:46:03,914 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%
+2026-02-10 03:46:04,918 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:05,921 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.6%
+2026-02-10 03:46:06,923 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:07,927 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:08,930 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:09,934 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:10,937 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:11,939 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:12,942 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.6%
+2026-02-10 03:46:13,945 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:14,948 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:15,953 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:16,955 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.7%
+2026-02-10 03:46:17,958 - WARNING - [DEFENSE] [Monitor] High Memory usage detected: 80.8%

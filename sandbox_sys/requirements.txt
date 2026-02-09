@@ -1,0 +1,6 @@
+psutil
+watchdog
+matplotlib
+fpdf
+pandas
+requests
